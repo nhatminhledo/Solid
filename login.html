@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OIDC Demo Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <h1>MyHyundai Login</h1>
+
+    <form action="/auth/authentication" method="get">
+        <input type="hidden" name="clientId" value="myclientid"/>
+        <input type="hidden" name="redirectUri" value="/consent.html"/>
+        <input type="hidden" name="state" value="xyz"/>
+
+        <label for="username">Username</label>
+        <input type="text" name="username" id="username" value="osev_7393@mailinator.com">
+        <br/>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password">
+        <br/>
+        <input type="submit" value="Login"/>
+
+        <p id="error"></p>
+    </form>
+
+    <script src="login.js"></script>
+</body>
+</html>
