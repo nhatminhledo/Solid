@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OIDC Demo Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MyHyundai Login</h1>
+        
+        <form action="/auth/authentication" method="get" class="login-form">
+            <input type="hidden" name="clientId" value="myclientid"/>
+            <input type="hidden" name="redirectUri" value="/consent.html"/>
+            <input type="hidden" name="state" value="xyz"/>
+
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" name="username" id="username" value="osev_7393@mailinator.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" required>
+            </div>
+            
+            <button type="submit" class="login-button">Login</button>
+            
+            <p class="error-message" id="error"></p>
+        </form>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
